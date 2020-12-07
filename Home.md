@@ -9,7 +9,7 @@
 [Configure the Environment](docs/Development.md)  
 [Sample Programs](docs/Samples.md)
 
-<hr><table width=100%><tr><td><img src="https://github.com/davidjwalling/drinker/blob/images/tso.png"></td></tr></table>
+<hr><table width=100%><tr><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/tso.png"></td></tr></table>
 
 &copy; 2010-2020 David J. Walling. MIT License.  
 <i>"What's a SOC-4? To keep your foot warm."</i>
