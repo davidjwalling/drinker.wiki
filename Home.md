@@ -9,7 +9,7 @@
 [Configure the Environment](https://github.com/davidjwalling/drinker/blob/master/docs/Development.md)  
 [Sample Programs](https://github.com/davidjwalling/drinker/blob/master/docs/Samples.md)
 
-<hr><table width=100%><tr><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/tso.png"></td><td width=30%><img src="https://github.com/davidjwalling/drinker/blob/master/images/drinker.png"><br>drinker @ <a href="https://dinopedia.fandom.com">dinopedia.fandom.com</a></td></tr></table>
+<hr><table width=100%><tr><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/drinker.png"></td><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/tso.png"></td></tr></table>
+drinker @ <a href="https://dinopedia.fandom.com">dinopedia.fandom.com</a><hr>
 
-&copy; 2010-2020 David J. Walling. MIT License.  
-<i>"What's a SOC-4? To keep your foot warm."</i>
+&copy; 2010-2020 David J. Walling. MIT License. <i>"What's a SOC-4? To keep your feet warm."</i>
