@@ -10,6 +10,6 @@
 [Sample Programs](https://github.com/davidjwalling/drinker/blob/master/docs/Samples.md)
 
 <hr><table width=100%><tr><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/drinker.png"></td><td><img src="https://github.com/davidjwalling/drinker/blob/master/images/tso.png"></td></tr></table>
-drinker @ <a href="https://dinopedia.fandom.com">dinopedia.fandom.com</a><hr>
+drinker @ <a href="https://dinopedia.fandom.com/wiki/Drinker">dinopedia.fandom.com</a><hr>
 
 &copy; 2010-2020 David J. Walling. MIT License. <i>"What's a SOC-4? To keep your feet warm."</i>
